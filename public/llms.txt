@@ -1,0 +1,8 @@
+# Lumière
+
+> AI-powered beauty assistant offering personalized, evidence-based skincare, haircare and cosmetic guidance.
+
+## Pages
+- [Home](/): Introduction to Lumière and how the AI consultant works.
+- [Services](/services): Skin concerns, life-stage guidance, haircare, cosmetics FAQ.
+- [Products](/products): Curated skincare and haircare products with ingredient breakdowns.
